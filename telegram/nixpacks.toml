@@ -1,8 +1,0 @@
-[phases.setup]
-nixPkgs = ["python311", "ffmpeg"]
-
-[phases.install]
-cmds = ["pip install -r bot/requirements.txt"]
-
-[start]
-cmd = "cd bot && python3 main.py"
