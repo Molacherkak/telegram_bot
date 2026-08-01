@@ -1,7 +1,0 @@
-python-telegram-bot==22.6
-yt-dlp==2026.3.3
-aiohttp==3.13.3
-aiofiles==25.1.0
-aiosqlite==0.20.0
-structlog==25.5.0
-gallery-dl
